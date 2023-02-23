@@ -3,4 +3,4 @@
 ## To get started view 
 
 [How to Self host](./selfhosting)
-Or [How to Collaborate](./collab)
+Or [How to Collaborate](./How-to-Collaborate)
