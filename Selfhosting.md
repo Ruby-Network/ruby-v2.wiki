@@ -52,7 +52,7 @@ services:
 ```
  - You can also just simply curl the docker-compose.yml file from github
  ```bash
-$ curl https://raw.githubusercontent.com/Ruby-Network/ruby/main/docker-compose.yml > docker-compose.yml
+$ curl https://raw.githubusercontent.com/Ruby-Network/ruby/main/docker/docker-compose.yml > docker-compose.yml
 ```
 - Change `<your port here>` to the port you want to use removing the `<>` around it.
 - Run the docker-compose file
